@@ -13,3 +13,10 @@ __pycache__/
 .venv/
 .ipynb_checkpoints/
 .env
+# safety-eval outputs: completions to harmful prompts must never be committed
+safety_results/
+completions/
+*.completions.jsonl
+refusal_rates.png
+all_results.json
+results_*.json
