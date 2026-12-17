@@ -1,0 +1,10 @@
+# Versions installed by nba_lora_colab.ipynb (checked as a compatible set on PyPI, Dec 2026).
+# PyTorch is not pinned: the notebook uses the build preinstalled on Colab (needs torch>=2.6 and a CUDA GPU).
+transformers==5.27.1
+peft==0.22.0
+trl==1.20.0
+datasets==5.2.0
+bitsandbytes==0.51.0
+accelerate==1.16.0
+# scripts/build_dataset.py only needs pandas
+pandas>=2.1

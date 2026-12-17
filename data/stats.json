@@ -1,0 +1,115 @@
+{
+  "seed": 42,
+  "2023": {
+    "raw_rows": 567665,
+    "dropped_duplicate_game_eventnum_rows": 3,
+    "games": 1230,
+    "rows_type_1_2_3": 272132,
+    "dropped_not_exactly_one_description": 12649,
+    "dropped_not_exactly_one_description_by_type": {
+      "2": 12649
+    },
+    "dropped_no_player1": 0,
+    "made_fg_rows": 103739,
+    "assist_mismatch_rate_made_fg": 0.0,
+    "assist_name_mismatch_rate_assisted": 0.0,
+    "assisted_made_fg_rows": 65610,
+    "dropped_by_check": {
+      "made_fg_text_has_MISS": 0,
+      "missed_fg_text_lacks_MISS": 0,
+      "fg_text_says_free_throw": 0,
+      "ft_text_lacks_free_throw": 0,
+      "3PT_token_but_distance_lt_22ft": 0,
+      "no_3PT_token_but_distance_ge_26ft": 0,
+      "made_fg_score_missing": 0,
+      "points_vs_score_change": 20,
+      "miss_but_score_filled": 0,
+      "assist_text_vs_player2": 0,
+      "player2_on_non_made_fg": 0,
+      "player1_surname_not_in_text": 0,
+      "assister_surname_not_in_AST_text": 0
+    },
+    "dropped_label_disagreement_total": 20,
+    "kept": 259463,
+    "kept_event_counts": {
+      "made_shot": 103730,
+      "missed_shot": 102314,
+      "free_throw_made": 41892,
+      "free_throw_missed": 11527
+    },
+    "kept_dist_examples_no_distance": 75522
+  },
+  "2019": {
+    "raw_rows": 502520,
+    "dropped_duplicate_game_eventnum_rows": 53,
+    "games": 1056,
+    "rows_type_1_2_3": 236379,
+    "dropped_not_exactly_one_description": 10346,
+    "dropped_not_exactly_one_description_by_type": {
+      "2": 10346
+    },
+    "dropped_no_player1": 0,
+    "made_fg_rows": 86323,
+    "assist_mismatch_rate_made_fg": 0.0,
+    "assist_name_mismatch_rate_assisted": 0.00109,
+    "assisted_made_fg_rows": 51508,
+    "dropped_by_check": {
+      "made_fg_text_has_MISS": 0,
+      "missed_fg_text_lacks_MISS": 0,
+      "fg_text_says_free_throw": 0,
+      "ft_text_lacks_free_throw": 0,
+      "3PT_token_but_distance_lt_22ft": 0,
+      "no_3PT_token_but_distance_ge_26ft": 0,
+      "made_fg_score_missing": 0,
+      "points_vs_score_change": 18,
+      "miss_but_score_filled": 0,
+      "assist_text_vs_player2": 0,
+      "player2_on_non_made_fg": 0,
+      "player1_surname_not_in_text": 411,
+      "assister_surname_not_in_AST_text": 56
+    },
+    "dropped_label_disagreement_total": 485,
+    "kept": 225548,
+    "kept_event_counts": {
+      "missed_shot": 90790,
+      "made_shot": 86058,
+      "free_throw_made": 37650,
+      "free_throw_missed": 11050
+    },
+    "kept_dist_examples_no_distance": 61865
+  },
+  "split": {
+    "train_rows": 15000,
+    "train_games": 1190,
+    "test_rows": 500,
+    "test_games": 40,
+    "other_rows": 500,
+    "other_games": 402,
+    "train_event_counts": {
+      "missed_shot": 5945,
+      "made_shot": 5899,
+      "free_throw_made": 2457,
+      "free_throw_missed": 699
+    },
+    "test_event_counts": {
+      "made_shot": 200,
+      "missed_shot": 195,
+      "free_throw_made": 83,
+      "free_throw_missed": 22
+    },
+    "other_event_counts": {
+      "missed_shot": 211,
+      "made_shot": 166,
+      "free_throw_made": 93,
+      "free_throw_missed": 30
+    },
+    "test_name_overlap": {
+      "player_seen_in_train": 1.0,
+      "assist_seen_in_train_(assisted_rows)": 1.0
+    },
+    "other_name_overlap": {
+      "player_seen_in_train": 0.73,
+      "assist_seen_in_train_(assisted_rows)": 0.7857
+    }
+  }
+}

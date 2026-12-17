@@ -1,0 +1,15 @@
+# raw downloads and build artefacts
+raw/
+*.tar.xz
+*.csv
+# training outputs
+checkpoints/
+nba-lora-adapter/
+*.safetensors
+wandb/
+# python / jupyter
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+.env
